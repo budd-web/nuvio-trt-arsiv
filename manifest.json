@@ -1,0 +1,20 @@
+{
+  "id": "com.nuvio.trtarsiv",
+  "name": "TRT Arşiv & Çocuk",
+  "logo": "https://www.trt.net.tr/static/img/trt-logo.png",
+  "version": "0.1.0",
+  "author": "NuvioTR Community",
+  "scrapers": [
+    {
+      "id": "trtarsiv",
+      "name": "CVN-TRT Arşiv & Çocuk",
+      "description": "TRT Arşiv ve resmî TRT Çocuk kaynaklarında TMDB ID ile içerik eşleştirir.",
+      "filename": "providers/trtarsiv.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true
+    }
+  ]
+}
